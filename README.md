@@ -1,76 +1,86 @@
-# 🌌 ELNATAN WULETAW | FUTURE ETHICAL HACKER and NOW Software engineer Portfolio
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=soft&color=auto&height=200&section=header&text=HAKIMI%20ZIYACH&fontSize=70&animation=fadeIn" stroke="20" />
-  
-  <p align="center">
-    <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Degree-Software_Engineering-blue?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Focus-System_Architecture-indigo?style=for-the-badge" />
-  </p>
-</div>
-
----
-👨‍💻 About Me I am **Elnatan Wuletaw**, widely known as **GHOST IN THE MACHINE**. I am a FAM. of 4th-year **Software Engineering student** with a passion for architecting scalable digital ecosystems and high-performance applications.
-
-My approach combines technical rigor with aesthetic precision, ensuring that every system I build is not only functional but also provides a world-class user experience.
-
-- 🔭 **Live Portfolio:** [Visit My Portfolio](https://hakimi1616.github.io/Portfolios/)
--  MY  MINDSET:** "INVISIBLE but ALWAYS INSIDE THE SYSTEM any way FEAR IS JUST A SYSTEM ERROR."
--  **Goal:** To solve 🌍 complex real-world problems but you won't see the process just you will feel the system change serieslly.
-
----
- 🛠 Technical Stack
- 
-### Languages & Core
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-### 🏗 Frameworks & Tools
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-🌟 Featured Ecosystems
-
- 🏥 Professional Developer (PD)
-A robust Hospital Management System built with **Java GUI (Swing)**. It integrates multiple stakeholders (Doctors, Pharmacists, and Accountants) into a single synchronized workflow.
-- **Key Feature:** Real-time room booking and automated medical billing.
-- **Tech:** Java, OOP Principles, Data Sync Logic.
-
- 💻 Elnatan Software Office
-A premium E-commerce interface built for high-end tech components.
-- **Key Feature:** Modern "Glassmorphism" UI and responsive Bento-grid layout.
-- **Tech:** HTML5, Tailwind CSS, JavaScript ES6,React,Node.JS
-
----
-
- 📈 Developer Stats
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hakimi1616&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Ziyach Stats" />
+  <img src="profile.jpg" alt="Elnatan Wuletaw" width="180" height="180" style="border-radius: 50%; object-fit: cover;">
+</p>
+
+<h1 align="center">🌌 Elnatan Wuletaw</h1>
+<p align="center">
+  <strong>Future Ethical Hacker &amp; Software Engineer | 4th-Year Software Engineering Student</strong><br>
+  <em>"INVISIBLE but ALWAYS INSIDE THE SYSTEM — FEAR IS JUST A SYSTEM ERROR."</em>
+</p>
+
+<p align="center">
+  <a href="https://hakimi1616.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-6366f1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Portfolio">
+  </a>
+  <a href="https://github.com/hakimi1616" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-hakimi1616-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://t.me/Elnatan1616" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-@Elnatan1616-2dd4bf?style=for-the-badge&logo=telegram&logoColor=0f172a" alt="Telegram">
+  </a>
 </p>
 
 ---
 
-🤝 Contact With Me +251 969 21 64 19
-If you're looking for a high-quality software architect for collaboration or hire, let's talk.
+## 👨‍💻 About Me
+I am **Elnatan Wuletaw**, widely known as **GHOST IN THE MACHINE**, a 4th-year Software Engineering student passionate about architecting scalable digital ecosystems, high-concurrency web apps, clean UI design, and video editing.
 
- 🤝 CALL ME FOR ANY PURPOSE +251 969216419
+My approach combines technical rigor with aesthetic precision, ensuring every system I build is functional, secure, and delivers a world-class user experience.
 
-<p align="left">
-  <a href="https://github.com/hakimi1616" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://t.me/@Elnatan1616" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://wa.me/251930547901" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="https://instagram.com/haki_mi1122" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://tiktok.com/@hakimi5057" target="_blank"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-</p>
+- **Mindset:** *"INVISIBLE but ALWAYS INSIDE THE SYSTEM — FEAR IS JUST A SYSTEM ERROR."*
+- **Goal:** Solve complex real-world problems so users don't just read about the change — they feel the system shift.
+- **Focus Areas:** Full-Stack Development • Web Design • Video Editing • Systems Architecture
 
 ---
 
-<div align="center">
-  <p><i>"The best way to predict the future is to invent it." - Alan Kay</i></p>
-  <h2"><b>Built by Elnatan Wuletaw © 2026</b></h2>
-</div>
+## 🛠 Technical Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages &amp; Core** | `Java` `Python` `JavaScript (ES6+)` `HTML5` `CSS3` |
+| **Frameworks &amp; Runtimes** | `React` `Node.js` `Spring` `Tailwind CSS` |
+| **Tools &amp; Environment** | `Git` `GitHub` `Linux` |
+
+---
+
+## 🌟 Featured Ecosystems
+
+### 🏥 HEALTH Enterprise (ERP)
+A robust Hospital Management System built with Java GUI (Swing), integrating **Doctors**, **Pharmacists**, and **Accountants** into a single synchronized workflow.
+- **Key Features:** Real-time room booking and automated medical billing.
+- **Tech:** `Java` `OOP Principles` `Data Sync Logic`
+
+### 💻 Elnatan Hardware Office (Elnatan HQ)
+A premium e-commerce interface engineered for high-end tech components and visual storytelling.
+- **Key Features:** Modern **Glassmorphism** UI and responsive Bento-grid layout.
+- **Tech:** `HTML5` `Tailwind CSS` `JavaScript ES6` `React` `Node.js`
+
+---
+
+## 📈 Developer Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hakimi1616&show_icons=true&theme=tokyonight&hide_border=true" alt="Elnatan GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hakimi1616&theme=tokyonight&hide_border=true" alt="Elnatan GitHub Streak" />
+</p>
+
+> *Note: If the external stats cards do not load in your region or network, open your [GitHub Profile](https://github.com/hakimi1616) directly to view live activity.*
+
+---
+
+## 🤝 Contact With Me
+If you are looking for a software architect, developer, designer, or editor for collaboration or hire, let's connect:
+
+- **Phone:** [+251 969 216 419](tel:+251969216419)
+- **WhatsApp:** [+251 969216419](https://wa.me/251969216419)
+- **Telegram:** [@Elnatan1616](https://t.me/Elnatan1616)
+- **Instagram:** [@elnatan_16](https://instagram.com/elnatan_16)
+- **TikTok:** [@elnatan520](https://tiktok.com/@elnatan520)
+- **GitHub:** [hakimi1616](https://github.com/hakimi1616)
+
+---
+
+<p align="center">
+  <em>"The best way to predict the future is to invent it."</em> — Alan Kay<br>
+  <strong>Built by Elnatan Wuletaw © 2026</strong>
+</p>
